@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# dotenv environment variables
+.env
+.env.*
+
+# SQLite database
+*.sqlite3
+*.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Pytest / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Logs
+*.log
+
+# Mypy / linting / type checking
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Pydantic-generated files (optional)
+__pydantic__/  
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+Dockerfile.*
+docker-compose.yml
+docker-compose.override.yml
+
+# FastAPI auto-generated OpenAPI docs (if saved)
+openapi.json
+docs/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
